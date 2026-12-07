@@ -6,15 +6,35 @@
   "repository": "https://github.com/fkribs/SaltshakerSSBMPlugin",
   "commit": "ea3ec3543182139a17ed26675b50195566107718",
   "version": "1.2.0",
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.1.0/saltshaker-plugin-slippi-ssbm-1.1.0.tgz",
-  "sha256": "25cc8e5d10536d0910fa523844a22e2051ea71a470b50087f2abc2b9d8439540",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.2.0/saltshaker-plugin-slippi-ssbm-1.2.0.tgz",
+  "sha256": "08681e7fd92ab7be60459247044981e499b18b27dd92734e503680446ff5e32a",
   "dev": false,
   "minClientVersion": "1.0.5",
   "emoteSlots": [
-    { "id": "up", "label": "D-pad Up", "x": 0.5, "y": 0.05 },
-    { "id": "right", "label": "D-pad Right", "x": 0.95, "y": 0.5 },
-    { "id": "down", "label": "D-pad Down", "x": 0.5, "y": 0.95 },
-    { "id": "left", "label": "D-pad Left", "x": 0.05, "y": 0.5 }
+    {
+      "id": "up",
+      "label": "D-pad Up",
+      "x": 0.5,
+      "y": 0.05
+    },
+    {
+      "id": "right",
+      "label": "D-pad Right",
+      "x": 0.95,
+      "y": 0.5
+    },
+    {
+      "id": "down",
+      "label": "D-pad Down",
+      "x": 0.5,
+      "y": 0.95
+    },
+    {
+      "id": "left",
+      "label": "D-pad Left",
+      "x": 0.05,
+      "y": 0.5
+    }
   ],
   "permissions": [
     "file.read",
