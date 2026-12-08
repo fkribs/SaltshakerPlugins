@@ -18,6 +18,7 @@
       "overlayWindowId": "Dolphin",
       "macOverlayWindowId": "Dolphin",
       "overlayProcessName": "Slippi Dolphin",
+      "overlayRenderer": "slippi-postprocessing",
       "moneyMatchEnabled": true,
       "dev": false
     },
