@@ -71,6 +71,15 @@
       "macDefault": "/Applications/Slippi Launcher.app/Contents/MacOS/Slippi Launcher"
     },
     {
+      "key": "slippiNetplayUserFolder",
+      "seedDefault": false,
+      "type": "path",
+      "label": "Slippi netplay user folder",
+      "description": "Dolphin User folder for the netplay installation. Saltshaker uses this folder for fullscreen emotes on Windows.",
+      "winDefault": "{appData}/Slippi Launcher/netplay/User",
+      "macDefault": "{home}/Library/Application Support/com.project-slippi.dolphin"
+    },
+    {
       "key": "autoLaunchSlippi",
       "type": "boolean",
       "label": "Auto-launch Slippi when plugin runs",
