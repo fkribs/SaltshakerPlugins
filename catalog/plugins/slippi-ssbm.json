@@ -80,6 +80,19 @@
       "macDefault": "{home}/Library/Application Support/com.project-slippi.dolphin"
     },
     {
+      "key": "slippiShaderReloadKey",
+      "type": "select",
+      "label": "Shader reload key",
+      "description": "Windows fullscreen emotes use this Dolphin hotkey. Automatic keeps an existing reload key or picks the first available of F13, F14 and F15. To apply a change to an existing setup, disable and re-enable fullscreen emotes.",
+      "default": "Automatic",
+      "options": [
+        "Automatic", "F13", "F14", "F15", "F1", "F2", "F3", "F4", "F5", "F6",
+        "F7", "F8", "F9", "F10", "F11", "F12", "A", "B", "C", "D", "E", "F",
+        "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T",
+        "U", "V", "W", "X", "Y", "Z"
+      ]
+    },
+    {
       "key": "autoLaunchSlippi",
       "type": "boolean",
       "label": "Auto-launch Slippi when plugin runs",
