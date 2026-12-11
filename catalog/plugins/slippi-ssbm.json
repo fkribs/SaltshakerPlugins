@@ -4,8 +4,8 @@
   "description": "Automatically connects voice calls during Slippi SSBM matches",
   "donationUrl": "https://buymeacoffee.com/fkribs",
   "repository": "https://github.com/fkribs/SaltshakerSSBMPlugin",
-  "commit": "ea3ec3543182139a17ed26675b50195566107718",
-  "version": "1.2.0",
+  "commit": "af6467191cfe8338f06b254052877bb9a590566e",
+  "version": "1.3.0",
   "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.2.0/saltshaker-plugin-slippi-ssbm-1.2.0.tgz",
   "sha256": "08681e7fd92ab7be60459247044981e499b18b27dd92734e503680446ff5e32a",
   "dev": false,
@@ -37,6 +37,8 @@
     }
   ],
   "permissions": [
+    "overlay.draw",
+    "json.post:https://internal.slippi.gg/graphql",
     "file.read",
     "dolphin.subscribe",
     "dolphin.spectate",
@@ -55,6 +57,13 @@
     }
   ],
   "settings": [
+    {
+      "key": "rankOverlay",
+      "type": "boolean",
+      "label": "Toggle Rank Overlay",
+      "description": "Show each player's Slippi rank beside their in-game name. For exclusive fullscreen on Windows, enable fullscreen emotes for Slippi.",
+      "default": false
+    },
     {
       "key": "hangupOnGameEnd",
       "type": "boolean",
