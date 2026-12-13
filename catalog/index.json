@@ -6,6 +6,7 @@
       "id": "slippi-ssbm",
       "name": "SSBM",
       "latest": "1.4.2",
+      "statsSchemaVersion": 1,
       "description": "Automatically connects voice calls during Slippi SSBM matches",
       "repo": "https://github.com/fkribs/SaltshakerSSBMPlugin",
       "icon": "icons/slippi-ssbm.png",
