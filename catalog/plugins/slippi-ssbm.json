@@ -4,13 +4,13 @@
   "description": "Automatically connects voice calls during Slippi SSBM matches",
   "donationUrl": "https://buymeacoffee.com/fkribs",
   "repository": "https://github.com/fkribs/SaltshakerSSBMPlugin",
-  "commit": "3a570ac7a5bbffbf757c3e6a56a445983887d522",
-  "version": "1.6.0",
+  "commit": "528851a141d7b01e892f5a3b9d4e48033f5da490",
+  "version": "1.7.0",
   "statsSchemaVersion": 1,
   "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.6.0/saltshaker-plugin-slippi-ssbm-1.6.0.tgz",
   "sha256": "7fcde3ea05eedcdcc4b337275fb7a0aed378a6f60585eb9d5b7834a3cf1249fc",
   "dev": false,
-  "minClientVersion": "3.6.0",
+  "minClientVersion": "3.7.0",
   "emoteSlots": [
     {
       "id": "up",
@@ -39,6 +39,7 @@
   ],
   "permissions": [
     "stats.report",
+    "stats.import",
     "dolphin.frames",
     "dolphin.inputs",
     "overlay.draw",
