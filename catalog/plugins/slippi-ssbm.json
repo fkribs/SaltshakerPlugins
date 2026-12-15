@@ -7,8 +7,8 @@
   "commit": "f0cba8a2900a91187b53aab5c7594af7778d31bf",
   "version": "1.13.0",
   "statsSchemaVersion": 1,
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.12.0/saltshaker-plugin-slippi-ssbm-1.12.0.tgz",
-  "sha256": "267aa46cc8e32413e7b4c011979bf989b2b70a9dd39662b5d2932190cbdc0159",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.13.0/saltshaker-plugin-slippi-ssbm-1.13.0.tgz",
+  "sha256": "5dd6c61e7b09b86711fa9ac5c6dbf64bd12717df307c2e2d147eb7720788012b",
   "dev": false,
   "minClientVersion": "3.12.0",
   "emoteSlots": [
