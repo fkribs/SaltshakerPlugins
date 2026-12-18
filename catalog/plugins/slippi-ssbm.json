@@ -4,8 +4,8 @@
   "description": "Automatically connects voice calls during Slippi SSBM matches",
   "donationUrl": "https://buymeacoffee.com/fkribs",
   "repository": "https://github.com/fkribs/SaltshakerSSBMPlugin",
-  "commit": "e09e30c6647d8474c181d9d7f9c990b85568caf3",
-  "version": "1.15.0",
+  "commit": "fa16d6fdf99d3e259f7930959bbdfbb0ef9e5835",
+  "version": "1.16.0",
   "statsSchemaVersion": 1,
   "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.15.0/saltshaker-plugin-slippi-ssbm-1.15.0.tgz",
   "sha256": "4266d87c42da55bb172938e9983a96ac4f7e8a76e246a4a47ecd66b055a62ab5",
@@ -71,6 +71,13 @@
       "type": "boolean",
       "label": "Toggle Rank Overlay",
       "description": "Show each player's Slippi rank beside the match timer. For exclusive fullscreen on Windows, enable fullscreen emotes for Slippi.",
+      "default": false
+    },
+    {
+      "key": "coachingOverlay",
+      "type": "boolean",
+      "label": "Toggle Coaching Overlay",
+      "description": "Show occasional coaching tips in Unranked and Direct singles. Uses local game frames while stats are enabled. Starts next game.",
       "default": false
     },
     {
