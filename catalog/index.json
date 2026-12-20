@@ -71,6 +71,7 @@
       "latest": "0.1.0",
       "description": "Play or watch live chess on Lichess and broadcast the chess window.",
       "repo": "https://github.com/fkribs/SaltshakerChessPlugin",
+      "icon": "icons/chess.png",
       "tags": [
         "chess",
         "lichess"
