@@ -77,6 +77,7 @@
       "key": "coachingOverlay",
       "type": "boolean",
       "label": "Toggle Coaching Overlay",
+      "beta": true,
       "description": "Show occasional coaching tips in Unranked and Direct singles. Uses local game frames while stats are enabled. Starts next game.",
       "default": false
     },
