@@ -1,16 +1,20 @@
 {
   "id": "chess",
   "name": "Chess",
-  "description": "Play or watch live chess on Lichess and broadcast the chess window.",
+  "description": "Play or broadcast Lichess games, record your results and import past games.",
   "repository": "https://github.com/fkribs/SaltshakerChessPlugin",
-  "commit": "9f22c8f54ac0b0fa9985a75ceb2a1e9ed8666982",
-  "version": "0.1.0",
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-v0.1.0/saltshaker-plugin-chess-0.1.0.tgz",
-  "sha256": "5778f19bd69b63ec94f3733c8a3284e24784658650f8358ce7c1f48dcdd3a25d",
+  "commit": "87eb0afd9359ea14dcdd0bcd409e448ae064e23b",
+  "version": "0.2.0",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-v0.2.0/saltshaker-plugin-chess-0.2.0.tgz",
+  "sha256": "19adf79d48ee92a8d03073e0ce4fca9cf846a821455df532cc358b569fcb437a",
   "dev": false,
-  "minClientVersion": "3.16.0",
+  "minClientVersion": "3.17.0",
   "permissions": [
     "bridge:browser.window",
-    "lichess:game.read"
-  ]
+    "lichess:game.read",
+    "lichess:history.read",
+    "stats.report",
+    "stats.import"
+  ],
+  "statsSchemaVersion": 1
 }

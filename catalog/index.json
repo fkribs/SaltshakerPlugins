@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T03:32:50.446Z",
+  "generatedAt": "2026-12-21T06:09:51.446Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -68,8 +68,8 @@
     {
       "id": "chess",
       "name": "Chess",
-      "latest": "0.1.0",
-      "description": "Play or watch live chess on Lichess and broadcast the chess window.",
+      "latest": "0.2.0",
+      "description": "Play or broadcast Lichess games, record your results and import past games.",
       "repo": "https://github.com/fkribs/SaltshakerChessPlugin",
       "tags": [
         "chess",
@@ -77,7 +77,8 @@
       ],
       "path": "plugins/chess.json",
       "broadcastWindowId": "plugin:browser",
-      "dev": false
+      "dev": false,
+      "statsSchemaVersion": 1
     }
   ]
 }
