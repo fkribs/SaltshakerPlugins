@@ -71,6 +71,7 @@
       "latest": "0.3.0",
       "description": "Automatically join your opponent in voice, broadcast Lichess games and record or import results.",
       "repo": "https://github.com/fkribs/SaltshakerChessPlugin",
+      "icon": "icons/chess.png",
       "tags": [
         "chess",
         "lichess"
