@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T06:33:24.009Z",
+  "generatedAt": "2026-12-21T06:42:57.420Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -67,10 +67,10 @@
     },
     {
       "id": "chess",
-      "name": "Chess",
-      "latest": "0.4.0",
+      "name": "Lichess",
+      "latest": "0.5.0",
       "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
-      "repo": "https://github.com/fkribs/SaltshakerChessPlugin",
+      "repo": "https://github.com/fkribs/SaltshakerLichessPlugin",
       "icon": "icons/chess.png",
       "tags": [
         "chess",

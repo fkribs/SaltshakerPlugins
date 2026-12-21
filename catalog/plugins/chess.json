@@ -1,12 +1,12 @@
 {
   "id": "chess",
-  "name": "Chess",
+  "name": "Lichess",
   "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
-  "repository": "https://github.com/fkribs/SaltshakerChessPlugin",
-  "commit": "45b59706a021d82ae882b5defe61017afe6182ca",
-  "version": "0.4.0",
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-v0.4.0/saltshaker-plugin-chess-0.4.0.tgz",
-  "sha256": "c98ff41dfd576032be050db417dc687c69c3e8c4475fdf2c243b925e22c49e4f",
+  "repository": "https://github.com/fkribs/SaltshakerLichessPlugin",
+  "commit": "fbb753e219f77cf64810981e819ea8e462b9b6d8",
+  "version": "0.5.0",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-v0.5.0/saltshaker-plugin-chess-0.5.0.tgz",
+  "sha256": "6ab8995141c1f4db2fbcfd191eff0d3b94d6df21ef5c778aa63338458abbb549",
   "dev": false,
   "minClientVersion": "3.19.0",
   "permissions": [
