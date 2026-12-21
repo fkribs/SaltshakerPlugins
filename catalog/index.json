@@ -68,7 +68,7 @@
     {
       "id": "chess",
       "name": "Lichess",
-      "latest": "0.5.0",
+      "latest": "0.6.0",
       "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
       "repo": "https://github.com/fkribs/SaltshakerLichessPlugin",
       "icon": "icons/lichess.png",
