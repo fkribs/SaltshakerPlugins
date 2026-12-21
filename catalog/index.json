@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T06:09:51.446Z",
+  "generatedAt": "2026-12-21T06:19:34.380Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -68,8 +68,8 @@
     {
       "id": "chess",
       "name": "Chess",
-      "latest": "0.2.0",
-      "description": "Play or broadcast Lichess games, record your results and import past games.",
+      "latest": "0.3.0",
+      "description": "Automatically join your opponent in voice, broadcast Lichess games and record or import results.",
       "repo": "https://github.com/fkribs/SaltshakerChessPlugin",
       "tags": [
         "chess",
