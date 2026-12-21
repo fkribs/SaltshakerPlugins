@@ -3,10 +3,10 @@
   "name": "Lichess",
   "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
   "repository": "https://github.com/fkribs/SaltshakerLichessPlugin",
-  "commit": "cea75a21c099d1a9c9145b2798961d2081ccd25e",
+  "commit": "ff2794ca8c692ff2abffb3fda1b73c995cafb60b",
   "version": "0.6.0",
   "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-v0.6.0/saltshaker-plugin-chess-0.6.0.tgz",
-  "sha256": "1446ee18926d58b3b8d5c22078c81e59bf2df728ad97ff8da04c46c849f633a8",
+  "sha256": "da4fbfbb7ca4eded00785974303509a19c99d62caa4b9822ed2c79663643df9d",
   "dev": false,
   "minClientVersion": "3.20.0",
   "permissions": [
@@ -15,7 +15,21 @@
     "lichess:voice",
     "lichess:history.read",
     "stats.report",
-    "stats.import"
+    "stats.import",
+    "stats.analyze"
   ],
-  "statsSchemaVersion": 1
+  "statsSchemaVersion": 1,
+  "workers": {
+    "gameAnalysis": {
+      "version": 1,
+      "entry": "dist/review.js",
+      "assets": [
+        "dist/chess.js",
+        "dist/stockfish.js",
+        "dist/stockfish.wasm"
+      ],
+      "priority": "low",
+      "timeoutMs": 180000
+    }
+  }
 }
