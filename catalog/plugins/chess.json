@@ -16,7 +16,7 @@
     "lichess:history.read",
     "stats.report",
     "stats.import",
-    "stats.analyze"
+    "stats.backgroundAnalysis"
   ],
   "statsSchemaVersion": 1,
   "workers": {

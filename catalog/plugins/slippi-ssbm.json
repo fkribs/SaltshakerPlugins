@@ -75,7 +75,7 @@
       "key": "rankOverlay",
       "type": "boolean",
       "label": "Toggle Rank Overlay",
-      "description": "Show each player's Slippi rank beside the match timer. For exclusive fullscreen on Windows, enable fullscreen emotes for Slippi.",
+      "description": "Show an icon for each player’s most recent Slippi rank, even if it’s from a previous season. Their current matchmaking rating (MMR) appears below the icon when available. For exclusive fullscreen on Windows, enable fullscreen emotes for Slippi.",
       "default": true
     },
     {

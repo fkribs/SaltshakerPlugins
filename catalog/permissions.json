@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "permissions": {
+    "app.launch": "Start an external application on your computer, such as the Slippi Launcher.",
+    "app.status:*": "Check whether the named game is running and detect when a new game session starts.",
+    "bridge:browser.window": "Open a browser window in Saltshaker and read its page titles and URLs as you navigate.",
+    "dolphin.frames": "Read live game frames from Dolphin, including player positions, actions and items, while stats recording is enabled.",
+    "dolphin.inputs": "Read controller inputs from Dolphin, including button presses, stick positions and trigger values.",
+    "dolphin.spectate": "Watch the selected spectate folder for new Slippi replays and read match details to join spectator calls.",
+    "dolphin.subscribe": "Receive Dolphin events such as game starts, game endings and disconnections.",
+    "file.read": "Read the files listed under Resources on this device.",
+    "file.watch": "Monitor the files listed under Resources for changes.",
+    "json.post:*": "Send data in JSON format to the web address shown in this permission.",
+    "lichess:game.read": "Read game details from Lichess, including the players, moves and result.",
+    "lichess:history.read": "Read your Lichess game history to import past games into Saltshaker.",
+    "lichess:voice": "Use your signed-in Lichess identity and current match to connect you to your opponent in voice chat.",
+    "network.exclusion.read:udp:*": "Check whether Windows has reserved the listed UDP port, which can prevent a game from using it.",
+    "network.listen.read:udp:*": "Check whether an application is listening on the listed UDP port. This check does not read network traffic.",
+    "notifications.show": "Show desktop notifications from this plugin.",
+    "overlay.draw": "Draw information such as ranks or coaching tips over your game.",
+    "stats.backgroundAnalysis": "Analyze completed games offline on this device, even when the plugin window is closed.",
+    "stats.import": "Import previously played games into your Saltshaker stats.",
+    "stats.report": "Record game statistics and send them to Saltshaker for your account."
+  }
+}
