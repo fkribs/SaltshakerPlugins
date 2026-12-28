@@ -67,6 +67,7 @@
     },
     {
       "id": "chess",
+      "moneyMatchEnabled": true,
       "name": "Lichess",
       "latest": "0.6.1",
       "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
