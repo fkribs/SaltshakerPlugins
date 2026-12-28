@@ -79,6 +79,7 @@
       ],
       "path": "plugins/chess.json",
       "broadcastWindowId": "plugin:browser",
+      "overlayWindowId": "plugin:browser",
       "dev": false,
       "statsSchemaVersion": 1
     }

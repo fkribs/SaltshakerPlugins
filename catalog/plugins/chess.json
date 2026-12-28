@@ -9,6 +9,12 @@
   "sha256": "862e60b438a3efd8c683fc3cc49a1ebfa58b86e6bc3f3948bc7f8d7dcc64a09d",
   "dev": false,
   "minClientVersion": "3.20.1",
+  "emoteSlots": [
+    { "id": "digit1", "label": "Ctrl + Shift + 1" },
+    { "id": "digit2", "label": "Ctrl + Shift + 2" },
+    { "id": "digit3", "label": "Ctrl + Shift + 3" },
+    { "id": "digit4", "label": "Ctrl + Shift + 4" }
+  ],
   "permissions": [
     "bridge:browser.window",
     "lichess:game.read",
