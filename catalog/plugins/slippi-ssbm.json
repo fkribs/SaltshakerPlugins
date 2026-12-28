@@ -2,13 +2,18 @@
   "id": "slippi-ssbm",
   "name": "SSBM",
   "description": "Automatically connects voice calls during Slippi SSBM matches",
+  "setupNotice": {
+    "title": "Exclusive fullscreen emotes require the Dolphin shader",
+    "message": "Without the shader, emotes only appear in windowed or borderless mode.",
+    "overlaySetup": "On Windows, open Emotes, select SSBM, then choose Install Fullscreen."
+  },
   "donationUrl": "https://buymeacoffee.com/fkribs",
   "repository": "https://github.com/fkribs/SaltshakerSSBMPlugin",
-  "commit": "7bc79077fb380a9ad33c5d525f246658b056ec0b",
-  "version": "1.19.0",
+  "commit": "1123df066fe559bca3ee7528b26083037471e189",
+  "version": "1.19.1",
   "statsSchemaVersion": 1,
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.19.0/saltshaker-plugin-slippi-ssbm-1.19.0.tgz",
-  "sha256": "e04ac0c5b8519459734486be609aa81e4a26f643affd3d5ce18950e2e269fc56",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/slippi-ssbm-v1.19.1/saltshaker-plugin-slippi-ssbm-1.19.1.tgz",
+  "sha256": "bb6f82415778a55721c8e3644bd13eaa65e06a209f391f9966be455e48c6f2d0",
   "dev": false,
   "minClientVersion": "3.15.0",
   "emoteSlots": [
@@ -71,7 +76,7 @@
       "type": "boolean",
       "label": "Toggle Rank Overlay",
       "description": "Show each player's Slippi rank beside the match timer. For exclusive fullscreen on Windows, enable fullscreen emotes for Slippi.",
-      "default": false
+      "default": true
     },
     {
       "key": "coachingOverlay",
@@ -87,6 +92,13 @@
       "label": "Hang up on game end",
       "description": "If enabled, Saltshaker will disconnect the call when Dolphin emits GameEnd.",
       "default": false
+    },
+    {
+      "key": "autoLaunchSlippi",
+      "type": "boolean",
+      "label": "Auto-launch Slippi when plugin runs",
+      "description": "Automatically launches the Slippi executable when the plugin starts.",
+      "default": true
     },
     {
       "key": "slippiExePath",
@@ -155,13 +167,6 @@
         "Y",
         "Z"
       ]
-    },
-    {
-      "key": "autoLaunchSlippi",
-      "type": "boolean",
-      "label": "Auto-launch Slippi when plugin runs",
-      "description": "Automatically launches the Slippi executable when the plugin starts.",
-      "default": false
     },
     {
       "key": "spectateFolder",
