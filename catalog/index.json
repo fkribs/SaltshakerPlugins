@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T20:21:39.234Z",
+  "generatedAt": "2026-12-30T22:53:28.994Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -81,6 +81,22 @@
       "broadcastWindowId": "plugin:browser",
       "overlayWindowId": "plugin:browser",
       "dev": false,
+      "statsSchemaVersion": 1
+    },
+    {
+      "id": "chess-com",
+      "name": "Chess.com",
+      "latest": "0.2.0",
+      "description": "Match voice with your opponent and record or import games into shared Chess stats. Independent of Chess.com.",
+      "repo": "https://github.com/fkribs/SaltshakerChessComPlugin",
+      "icon": "icons/chess-com.png",
+      "tags": [
+        "chess",
+        "chess.com"
+      ],
+      "path": "plugins/chess-com.json",
+      "broadcastWindowId": "plugin:browser",
+      "dev": true,
       "statsSchemaVersion": 1
     }
   ]
