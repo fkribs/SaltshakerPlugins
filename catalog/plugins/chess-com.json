@@ -7,7 +7,7 @@
   "version": "0.2.0",
   "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-com-v0.2.0/saltshaker-plugin-chess-com-0.2.0.tgz",
   "sha256": "c60ab28730239d7bbcdaa1767a7f1a95338d9c36bcd31b5ad96de881087c2ac1",
-  "dev": true,
+  "dev": false,
   "minClientVersion": "3.20.7",
   "permissions": [
     "bridge:browser.window",
