@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T19:21:20.316Z",
+  "generatedAt": "2026-12-31T20:21:03.806Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -85,9 +85,10 @@
     },
     {
       "id": "chess-com",
+      "moneyMatchEnabled": true,
       "name": "Chess.com",
-      "latest": "0.2.1",
-      "description": "Match voice with your opponent and record or import games into shared Chess stats. Independent of Chess.com.",
+      "latest": "0.3.0",
+      "description": "Match voice, broadcast live games with spectator betting, play money matches and track Chess stats. Independent of Chess.com.",
       "repo": "https://github.com/fkribs/SaltshakerChessComPlugin",
       "icon": "icons/chess-com.png",
       "tags": [

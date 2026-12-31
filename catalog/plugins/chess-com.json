@@ -1,12 +1,12 @@
 {
   "id": "chess-com",
   "name": "Chess.com",
-  "description": "Match voice with your opponent and record or import games into shared Chess stats. Independent of Chess.com.",
+  "description": "Match voice, broadcast live games with spectator betting, play money matches and track Chess stats. Independent of Chess.com.",
   "repository": "https://github.com/fkribs/SaltshakerChessComPlugin",
-  "commit": "c743d00e12e4de66f1b1144cbe04eced2b472925",
-  "version": "0.2.1",
-  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-com-v0.2.1/saltshaker-plugin-chess-com-0.2.1.tgz",
-  "sha256": "a36374aed142c86efa7b6c8a2c45acbb10b7fc9cb9108635cc772f2fc32569ff",
+  "commit": "eb3201b3d23ef9c91dc71cd193f7274ad47ee6c7",
+  "version": "0.3.0",
+  "artifactUrl": "https://github.com/fkribs/SaltshakerPlugins/releases/download/chess-com-v0.3.0/saltshaker-plugin-chess-com-0.3.0.tgz",
+  "sha256": "8cab48dca950327fe54c26c251609503d5885e277aea7e8c680380c0e4a885e3",
   "dev": false,
   "minClientVersion": "3.20.7",
   "settings": [
