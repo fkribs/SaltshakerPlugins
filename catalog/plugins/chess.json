@@ -15,6 +15,15 @@
     { "id": "digit3", "label": "Ctrl + Shift + 3" },
     { "id": "digit4", "label": "Ctrl + Shift + 4" }
   ],
+  "settings": [
+    {
+      "key": "hangupOnGameEnd",
+      "type": "boolean",
+      "label": "Hang up on game end",
+      "description": "Disconnect the voice call automatically when the game ends.",
+      "default": false
+    }
+  ],
   "permissions": [
     "bridge:browser.window",
     "lichess:game.read",

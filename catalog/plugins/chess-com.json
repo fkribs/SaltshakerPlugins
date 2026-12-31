@@ -9,6 +9,15 @@
   "sha256": "c60ab28730239d7bbcdaa1767a7f1a95338d9c36bcd31b5ad96de881087c2ac1",
   "dev": false,
   "minClientVersion": "3.20.7",
+  "settings": [
+    {
+      "key": "hangupOnGameEnd",
+      "type": "boolean",
+      "label": "Hang up on game end",
+      "description": "Disconnect the voice call automatically when the game ends.",
+      "default": false
+    }
+  ],
   "permissions": [
     "bridge:browser.window",
     "chess-com:board.read",

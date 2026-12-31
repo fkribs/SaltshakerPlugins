@@ -9,6 +9,15 @@
   "sha256": "8e68ae6ff081f9fd71cc8f5914c6632383279b61e2f142111c28f670f05176fb",
   "dev": true,
   "minClientVersion": "2.1.0",
+  "settings": [
+    {
+      "key": "hangupOnGameEnd",
+      "type": "boolean",
+      "label": "Hang up on game end",
+      "description": "Disconnect the voice call automatically when the Rivals connection ends.",
+      "default": false
+    }
+  ],
   "permissions": [
     "file.read",
     "file.watch"
