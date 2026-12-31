@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T21:52:10.132Z",
+  "generatedAt": "2026-12-31T22:59:28.671Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -97,6 +97,7 @@
       ],
       "path": "plugins/chess-com.json",
       "broadcastWindowId": "plugin:browser",
+      "overlayWindowId": "plugin:browser",
       "dev": false,
       "statsSchemaVersion": 1
     }

@@ -9,6 +9,12 @@
   "sha256": "ab22c4a093dca81640a9b4db60da89cf080075d3caf4ab405da803c198e21719",
   "dev": false,
   "minClientVersion": "3.20.7",
+  "emoteSlots": [
+    { "id": "digit1", "label": "Ctrl + Shift + 1" },
+    { "id": "digit2", "label": "Ctrl + Shift + 2" },
+    { "id": "digit3", "label": "Ctrl + Shift + 3" },
+    { "id": "digit4", "label": "Ctrl + Shift + 4" }
+  ],
   "settings": [
     {
       "key": "hangupOnGameEnd",
