@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T23:16:17.124Z",
+  "generatedAt": "2026-12-31T19:21:20.316Z",
   "plugins": [
     {
       "id": "slippi-ssbm",
@@ -26,7 +26,7 @@
     {
       "id": "rivals-of-aether",
       "name": "Rivals of Aether",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "description": "Automatically connects voice calls for Rivals of Aether 2",
       "repo": "https://github.com/fkribs/SaltshakerROAPlugin",
       "icon": "icons/roa.png",
@@ -69,7 +69,7 @@
       "id": "chess",
       "moneyMatchEnabled": true,
       "name": "Lichess",
-      "latest": "0.6.1",
+      "latest": "0.6.2",
       "description": "Join your opponent in voice, broadcast Lichess games and analyze moves from live or imported games.",
       "repo": "https://github.com/fkribs/SaltshakerLichessPlugin",
       "icon": "icons/lichess.png",
@@ -86,7 +86,7 @@
     {
       "id": "chess-com",
       "name": "Chess.com",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "description": "Match voice with your opponent and record or import games into shared Chess stats. Independent of Chess.com.",
       "repo": "https://github.com/fkribs/SaltshakerChessComPlugin",
       "icon": "icons/chess-com.png",
